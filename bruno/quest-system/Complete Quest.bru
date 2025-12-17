@@ -1,0 +1,22 @@
+meta {
+  name: Complete Quest
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{base-url}}/quest
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "userId": "1",
+    "questId": "1"
+  }
+}
+
+settings {
+  encodeUrl: true
+}
